@@ -1,0 +1,9 @@
+machine lamp
+
+reg level : 0..2 = 0
+
+on a {
+  level = level + 1
+}
+
+run "aab"
